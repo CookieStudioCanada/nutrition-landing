@@ -16,6 +16,15 @@
     } else {
       nav.classList.remove("scrolled");
     }
+
+    var themeMeta = document.querySelector('meta[name="theme-color"]');
+    if (themeMeta) {
+      var download = document.getElementById("download");
+      var inCta =
+        download &&
+        download.getBoundingClientRect().top <= window.innerHeight * 0.45;
+      themeMeta.setAttribute("content", inCta ? "#28a745" : "#effdf3");
+    }
   }
 
   window.addEventListener("scroll", onScroll, { passive: true });
