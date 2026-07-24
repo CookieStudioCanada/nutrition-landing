@@ -4,6 +4,7 @@
   --accent: #28a745;
   --accent-dark: #1e7e34;
   --accent-light: #d4edda;
+  --hero-top: #effdf3;
   --text: #1a1a1a;
   --text-muted: #6c757d;
   --bg: #ffffff;
@@ -36,6 +37,12 @@ body {
   max-width: 100%;
 }
 
+#mainNav:not(.scrolled) {
+  background: rgba(239, 253, 243, 0.92);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
 .text-purple { color: var(--purple) !important; }
 .bg-purple-subtle { background-color: rgba(111, 66, 193, 0.12) !important; }
 
@@ -45,7 +52,7 @@ body {
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   transition: box-shadow 0.3s ease, background 0.3s ease;
-  padding-top: 0.75rem;
+  padding-top: calc(0.75rem + env(safe-area-inset-top, 0px));
   padding-bottom: 0.75rem;
 }
 
@@ -193,6 +200,23 @@ body {
   padding: 0;
   background: linear-gradient(160deg, #2ecc71 0%, var(--accent) 42%, var(--accent-dark) 100%);
   color: #fff;
+  min-height: 100svh;
+  min-height: 100dvh;
+}
+
+#nutrients.page-screen {
+  min-height: auto;
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+}
+
+.footer-brand-row {
+  display: contents;
+}
+
+.footer-copy {
+  font-size: 0.78rem;
+  color: inherit;
 }
 
 .cta-shell {
@@ -219,10 +243,11 @@ body {
 .hero-bg {
   position: absolute;
   inset: 0;
+  top: calc(-1 * env(safe-area-inset-top, 0px));
   background:
     radial-gradient(circle at 85% 12%, rgba(40, 167, 69, 0.22) 0%, transparent 42%),
     radial-gradient(circle at 10% 88%, rgba(40, 167, 69, 0.14) 0%, transparent 38%),
-    linear-gradient(165deg, #effdf3 0%, #ffffff 48%, #f4fbf6 100%);
+    linear-gradient(165deg, var(--hero-top) 0%, #ffffff 48%, #f4fbf6 100%);
   z-index: 0;
   overflow: hidden;
 }
@@ -656,6 +681,8 @@ body {
   font-size: 1.1rem;
   font-weight: 700;
   margin-bottom: 0.5rem;
+  text-align: justify;
+  hyphens: auto;
 }
 
 .feature-card p {
@@ -663,6 +690,8 @@ body {
   color: var(--text-muted);
   margin-bottom: 0;
   line-height: 1.6;
+  text-align: justify;
+  hyphens: auto;
 }
 
 /* Nutrient dashboard */
@@ -984,6 +1013,19 @@ body {
     padding: 5rem 0 1.5rem;
   }
 
+  html {
+    background: var(--accent-dark);
+  }
+
+  .hero-preview-col {
+    display: none;
+  }
+
+  #nutrients.page-screen {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+  }
+
   .hero-shell {
     padding-top: 5rem;
     padding-bottom: 1.5rem;
@@ -1076,8 +1118,9 @@ body {
   }
 
   #features .feature-card h3 {
-    font-size: 0.86rem;
+    font-size: 0.76rem;
     margin-bottom: 0.25rem;
+    line-height: 1.25;
   }
 
   #features .feature-card p {
@@ -1126,7 +1169,11 @@ body {
   }
 
   #nutrients .row {
-    --bs-gutter-y: 1.25rem;
+    --bs-gutter-y: 0.75rem;
+  }
+
+  #nutrients.page-screen {
+    justify-content: flex-start;
   }
 
   .nutrients-copy h2 {
@@ -1177,8 +1224,11 @@ body {
 
   .cta-shell {
     justify-content: center;
-    padding-top: 5rem;
-    padding-bottom: max(1rem, env(safe-area-inset-bottom));
+    padding-top: calc(5rem + env(safe-area-inset-top, 0px));
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+    min-height: 100svh;
+    min-height: 100dvh;
+    background: linear-gradient(160deg, #2ecc71 0%, var(--accent) 42%, var(--accent-dark) 100%);
   }
 
   .cta-footer {
@@ -1186,11 +1236,35 @@ body {
     padding-bottom: 0;
   }
 
+  .footer-brand-row {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.35rem;
+    width: 100%;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
 }
 
 @media (min-width: 992px) {
   .page-screen {
     padding: 5.5rem 0 2rem;
+  }
+
+  #nutrients.page-screen {
+    min-height: 100svh;
+    min-height: 100dvh;
+    padding-top: 5.5rem;
+    padding-bottom: 2rem;
+  }
+
+  .footer-brand-row {
+    display: contents;
   }
 
   .hero-shell {
