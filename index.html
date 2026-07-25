@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" data-i18n="meta.description" content="Nutrition — AI-powered meal logging, smart goals, and a personal coach. Track 8 nutrients. Your data stays on your device.">
+  <meta name="theme-color" content="#effdf3">
   <title data-i18n="meta.title">Nutrition — Log smarter. Hit your targets.</title>
   <link rel="alternate" hreflang="en-CA" href="./" id="hreflang-en">
   <link rel="alternate" hreflang="fr-CA" href="./?lang=fr" id="hreflang-fr">
@@ -31,8 +32,7 @@
           <li class="nav-item"><a class="nav-link" href="help.html" data-locale-link="help.html" data-i18n="nav.help">Help</a></li>
           <li class="nav-item"><a class="nav-link" href="#privacy" data-i18n="nav.privacy">Privacy</a></li>
           <li class="nav-item">
-            <div class="lang-toggle" role="group" data-i18n-aria="lang.toggle" data-active-lang="en" aria-label="Language">
-              <span class="lang-toggle-thumb" aria-hidden="true"></span>
+            <div class="lang-switch" role="group" data-i18n-aria="lang.toggle" data-active-lang="en" aria-label="Language">
               <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
               <button type="button" class="lang-btn" data-lang="fr" aria-pressed="false">FR</button>
             </div>
@@ -58,21 +58,16 @@
             <span class="hero-title-line" data-i18n="hero.title1">Snap a meal.</span>
             <span class="hero-title-line"><span data-i18n="hero.title2a">Track every </span><em>macro</em><span data-i18n="hero.title2b">.</span></span>
           </h1>
-          <p class="hero-lead" data-i18n="hero.lead">Photo, text, or chat — get calories, protein, carbs, and five more nutrients in seconds. No database hunting.</p>
+          <p class="hero-lead" data-i18n="hero.lead">Photo, text, or chat — get calories, protein, carbs, and five more nutrients in seconds.</p>
           <ul class="hero-highlights list-unstyled mb-0" aria-label="Key features">
-            <li><i class="bi bi-bar-chart-fill" aria-hidden="true"></i> <span data-i18n="hero.highlight1">8 nutrients</span></li>
-            <li><i class="bi bi-camera-fill" aria-hidden="true"></i> <span data-i18n="hero.highlight2">AI logging</span></li>
-            <li><i class="bi bi-shield-lock-fill" aria-hidden="true"></i> <span data-i18n="hero.highlight3">Stays on iPhone</span></li>
+            <li><i class="bi bi-camera-fill" aria-hidden="true"></i> <span data-i18n="hero.highlight1">AI logging</span></li>
+            <li><i class="bi bi-robot" aria-hidden="true"></i> <span data-i18n="hero.highlight2">Personal coach</span></li>
+            <li><i class="bi bi-bar-chart-fill" aria-hidden="true"></i> <span data-i18n="hero.highlight3">8 nutrients</span></li>
           </ul>
           <div class="hero-actions">
             <a class="btn btn-success btn-hero-primary" href="#download" data-i18n="hero.cta1">Coming to App Store</a>
             <a class="btn btn-outline-secondary btn-hero-secondary" href="#features" data-i18n="hero.cta2">See features</a>
           </div>
-          <ul class="hero-trust list-unstyled mb-0">
-            <li><i class="bi bi-camera-fill" aria-hidden="true"></i> <span data-i18n="hero.trust1">Photo logging</span></li>
-            <li><i class="bi bi-shield-lock-fill" aria-hidden="true"></i> <span data-i18n="hero.trust2">On your iPhone</span></li>
-            <li><i class="bi bi-chat-heart-fill" aria-hidden="true"></i> <span data-i18n="hero.trust3">Personal coach</span></li>
-          </ul>
         </div>
         <div class="col-lg-6 hero-preview-col">
           <div class="hero-mobile-preview" aria-hidden="true">
@@ -122,20 +117,20 @@
         <div class="col-6 col-lg-4">
           <article class="feature-card h-100">
             <div class="feature-icon bg-success-subtle text-success"><i class="bi bi-camera-fill"></i></div>
-            <h3 data-i18n="feature1.title">AI meal logging</h3>
+            <h3 data-i18n="feature1.title">AI logging</h3>
             <p data-i18n="feature1.desc">Photo, camera, or text — get a full nutrition breakdown in seconds. No manual database hunting.</p>
           </article>
         </div>
         <div class="col-6 col-lg-4">
           <article class="feature-card h-100">
             <div class="feature-icon bg-warning-subtle text-warning"><i class="bi bi-bar-chart-fill"></i></div>
-            <h3 data-i18n="feature2.title">8 nutrients, color-coded</h3>
+            <h3 data-i18n="feature2.title">8 nutrients</h3>
             <p data-i18n="feature2.desc">Calories, protein, carbs, fat, fiber, sugar, saturated fat, and sodium — progress at a glance.</p>
           </article>
         </div>
         <div class="col-6 col-lg-4">
           <article class="feature-card h-100">
-            <div class="feature-icon bg-primary-subtle text-primary"><i class="bi bi-chat-heart-fill"></i></div>
+            <div class="feature-icon bg-primary-subtle text-primary"><i class="bi bi-robot"></i></div>
             <h3 data-i18n="feature3.title">Personal coach</h3>
             <p data-i18n="feature3.desc">Chat that knows your goals, logs, and habits. Attach photos or PDFs for context.</p>
           </article>
@@ -143,7 +138,7 @@
         <div class="col-6 col-lg-4">
           <article class="feature-card h-100">
             <div class="feature-icon bg-purple-subtle text-purple"><i class="bi bi-journal-bookmark-fill"></i></div>
-            <h3 data-i18n="feature4.title">Recipes &amp; quick items</h3>
+            <h3 data-i18n="feature4.title">Quick recipes</h3>
             <p data-i18n="feature4.desc">Save go-to meals once. Log them instantly from Home with a simple slash command.</p>
           </article>
         </div>
@@ -156,8 +151,8 @@
         </div>
         <div class="col-6 col-lg-4">
           <article class="feature-card h-100">
-            <div class="feature-icon bg-info-subtle text-info"><i class="bi bi-calendar3"></i></div>
-            <h3 data-i18n="feature6.title">History &amp; export</h3>
+            <div class="feature-icon bg-info-subtle text-info"><i class="bi bi-file-earmark-arrow-down"></i></div>
+            <h3 data-i18n="feature6.title">Export data</h3>
             <p data-i18n="feature6.desc">Browse any day on the calendar. Export meals, goals, recipes, and weight history as CSV anytime.</p>
           </article>
         </div>
@@ -228,89 +223,76 @@
   </section>
 
   <!-- Privacy -->
-  <section class="section page-screen" id="privacy">
+  <section class="section section-trust page-screen" id="privacy">
     <div class="container">
-      <div class="row align-items-center g-5">
-        <div class="col-lg-6">
-          <div class="privacy-visual">
-            <div class="privacy-icon-wrap"><i class="bi bi-shield-lock-fill"></i></div>
-            <p class="privacy-tagline" data-i18n="privacy.tagline">Your journal stays yours</p>
-          </div>
+      <div class="trust-header text-center">
+        <h2 data-i18n="privacy.title">Your log stays on your iPhone</h2>
+        <p class="text-secondary lead-sm mb-0" data-i18n="privacy.lead">No account. No cloud journal. Just honest, on-device tracking.</p>
+      </div>
+      <div class="row g-3 g-lg-4 trust-grid">
+        <div class="col-md-4">
+          <article class="trust-card">
+            <div class="trust-card-icon bg-success-subtle text-success"><i class="bi bi-phone-fill"></i></div>
+            <h3 data-i18n="privacy.item1.title">On your iPhone</h3>
+            <p data-i18n="privacy.item1.desc">Meals, goals, and history stay in Apple's local storage. We never receive your journal.</p>
+          </article>
         </div>
-        <div class="col-lg-6">
-          <h2 data-i18n="privacy.title">Private by design</h2>
-          <p class="text-secondary lead-sm" data-i18n="privacy.lead">Your nutrition journal stays on your iPhone — not our servers. Built for privacy under Canadian law.</p>
-          <ul class="privacy-list">
-            <li>
-              <i class="bi bi-phone-fill privacy-list-icon text-success"></i>
-              <div>
-                <strong data-i18n="privacy.item1.title">On-device journal</strong>
-                <span data-i18n="privacy.item1.desc">Meals, goals, recipes, and weight history stay on your iPhone via Apple's local storage. No account required — we never receive your journal on our servers.</span>
-              </div>
-            </li>
-            <li>
-              <i class="bi bi-eye-slash-fill privacy-list-icon text-secondary"></i>
-              <div>
-                <strong data-i18n="privacy.item2.title">No ads, no data sales</strong>
-                <span data-i18n="privacy.item2.desc">Nutrition doesn't sell your information or use it for advertising. This site uses no tracking cookies or analytics scripts.</span>
-              </div>
-            </li>
-            <li>
-              <i class="bi bi-stars privacy-list-icon text-primary"></i>
-              <div>
-                <strong data-i18n="privacy.item3.title">AI only when you ask</strong>
-                <span data-i18n="privacy.item3.desc">Photo analysis and coaching send content to Google Gemini only when you tap those features. Nothing runs in the background.</span>
-              </div>
-            </li>
-            <li>
-              <i class="bi bi-download privacy-list-icon text-info"></i>
-              <div>
-                <strong data-i18n="privacy.item4.title">You control your data</strong>
-                <span data-i18n="privacy.item4.desc">Export everything as CSV from Settings, or delete all app data by removing the app from your device.</span>
-              </div>
-            </li>
-          </ul>
+        <div class="col-md-4">
+          <article class="trust-card">
+            <div class="trust-card-icon bg-info-subtle text-info"><i class="bi bi-file-earmark-arrow-down"></i></div>
+            <h3 data-i18n="privacy.item2.title">Export anytime</h3>
+            <p data-i18n="privacy.item2.desc">Download everything as CSV from Settings whenever you want a copy.</p>
+          </article>
+        </div>
+        <div class="col-md-4">
+          <article class="trust-card">
+            <div class="trust-card-icon bg-secondary-subtle text-secondary"><i class="bi bi-eye-slash-fill"></i></div>
+            <h3 data-i18n="privacy.item3.title">No ads. No tracking.</h3>
+            <p data-i18n="privacy.item3.desc">We don't sell your data or show ads — in the app or on this site.</p>
+          </article>
         </div>
       </div>
+      <p class="trust-policy text-center mb-0">
+        <a href="privacy.html" data-locale-link="privacy.html" data-i18n="privacy.policyLink">Read the full privacy policy →</a>
+      </p>
     </div>
   </section>
 
   <!-- Download CTA -->
   <section class="section cta-section page-screen page-screen-end" id="download">
     <div class="container cta-shell">
-      <div class="cta-card fade-in">
-        <span class="cta-mark">🍎</span>
-        <h2 data-i18n="cta.title">Ready to eat with clarity?</h2>
-        <p class="cta-lead mb-0" data-i18n="cta.lead">Coming soon to the App Store</p>
-        <div class="cta-actions">
-          <a class="app-store-badge-link" href="#" aria-disabled="true" data-i18n-aria="cta.badgeAlt" aria-label="Download on the App Store — coming soon">
-            <img class="app-store-badge-img" src="assets/app-store-badge-en.svg" width="160" height="54" data-i18n-alt="cta.badgeAlt" alt="Download on the App Store — coming soon">
-          </a>
-          <form class="waitlist-form" action="https://formsubmit.co/cookietechnologiescanada@gmail.com" method="POST">
-            <input type="hidden" name="_subject" value="Nutrition waitlist signup">
-            <input type="hidden" name="_captcha" value="false">
-            <input type="hidden" name="_template" value="table">
-            <label class="waitlist-label" for="waitlist-email" data-i18n="waitlist.label">Get notified at launch</label>
-            <div class="waitlist-row">
-              <input class="waitlist-input" id="waitlist-email" type="email" name="email" required autocomplete="email" data-i18n-placeholder="waitlist.placeholder" placeholder="you@example.com">
-              <button class="btn btn-light waitlist-btn" type="submit" data-i18n="waitlist.button">Notify me</button>
-            </div>
-            <p class="waitlist-feedback" role="status" aria-live="polite" hidden></p>
-          </form>
+      <div class="cta-body">
+        <div class="cta-card fade-in">
+          <span class="cta-mark">🍎</span>
+          <h2 data-i18n="cta.title">Ready to eat with clarity?</h2>
+          <p class="cta-lead mb-0" data-i18n="cta.lead">Coming soon to the App Store</p>
+          <div class="cta-actions">
+            <form class="waitlist-form" action="https://formsubmit.co/cookietechnologiescanada@gmail.com" method="POST">
+              <input type="hidden" name="_subject" value="Nutrition waitlist signup">
+              <input type="hidden" name="_captcha" value="false">
+              <input type="hidden" name="_template" value="table">
+              <label class="waitlist-label" for="waitlist-email" data-i18n="waitlist.label">Get notified at launch</label>
+              <div class="waitlist-row">
+                <input class="waitlist-input" id="waitlist-email" type="email" name="email" required autocomplete="email" data-i18n-placeholder="waitlist.placeholder" placeholder="you@example.com">
+                <button class="btn btn-light waitlist-btn" type="submit" data-i18n="waitlist.button">Notify me</button>
+              </div>
+              <p class="waitlist-feedback" role="status" aria-live="polite" hidden></p>
+            </form>
+          </div>
         </div>
+        <footer class="site-footer cta-footer">
+          <div class="footer-inner">
+            <span class="footer-brand"><span class="brand-icon">🍎</span> Nutrition</span>
+            <span class="footer-copy">© 2026 Cookie Technologies Canada</span>
+            <nav class="footer-legal" aria-label="Legal">
+              <a class="footer-contact" href="privacy.html" data-locale-link="privacy.html" data-i18n="footer.privacy">Privacy</a>
+              <a class="footer-contact" href="terms.html" data-locale-link="terms.html" data-i18n="footer.terms">Terms</a>
+              <a class="footer-contact" href="help.html" data-locale-link="help.html" data-i18n="footer.help">Help</a>
+              <a class="footer-contact" href="mailto:cookietechnologiescanada@gmail.com" data-i18n="footer.contact">Contact</a>
+            </nav>
+          </div>
+        </footer>
       </div>
-      <footer class="site-footer cta-footer">
-        <div class="footer-inner">
-          <span class="footer-brand"><span class="brand-icon">🍎</span> Nutrition</span>
-          <span class="footer-copy">© 2026 Cookie Technologies Canada</span>
-          <nav class="footer-legal" aria-label="Legal">
-            <a class="footer-contact" href="privacy.html" data-locale-link="privacy.html" data-i18n="footer.privacy">Privacy</a>
-            <a class="footer-contact" href="terms.html" data-locale-link="terms.html" data-i18n="footer.terms">Terms</a>
-            <a class="footer-contact" href="help.html" data-locale-link="help.html" data-i18n="footer.help">Help</a>
-            <a class="footer-contact" href="mailto:cookietechnologiescanada@gmail.com" data-i18n="footer.contact">Contact</a>
-          </nav>
-        </div>
-      </footer>
     </div>
   </section>
 

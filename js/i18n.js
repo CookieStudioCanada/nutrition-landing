@@ -21,15 +21,12 @@
       "hero.title2a": "Track every ",
       "hero.title2b": ".",
       "hero.lead":
-        "Photo, text, or conversation — get calories, protein, carbs, and five more nutrients in seconds. No database hunting.",
-      "hero.highlight1": "8 nutrients",
-      "hero.highlight2": "AI logging",
-      "hero.highlight3": "Stays on iPhone",
+        "Photo, text, or chat — get calories, protein, carbs, and five more nutrients in seconds.",
+      "hero.highlight1": "AI logging",
+      "hero.highlight2": "Personal coach",
+      "hero.highlight3": "8 nutrients",
       "hero.cta1": "Coming to App Store",
       "hero.cta2": "See features",
-      "hero.trust1": "Photo logging",
-      "hero.trust2": "On your iPhone",
-      "hero.trust3": "Personal coach",
       "hero.preview.chip": "AI scan",
       "hero.preview.meal": "Salmon rice bowl",
       "hero.preview.logged": "520 kcal · logged",
@@ -38,22 +35,22 @@
       "hero.preview.fat": "Fat",
       "features.title": "Built for real life",
       "features.sub": "Quick logging, deep tracking, zero clutter.",
-      "feature1.title": "AI meal logging",
+      "feature1.title": "AI logging",
       "feature1.desc":
         "Photo, camera, or text — get a full nutrition breakdown in seconds. No manual database hunting.",
-      "feature2.title": "8 nutrients, color-coded",
+      "feature2.title": "8 nutrients",
       "feature2.desc":
         "Calories, protein, carbs, fat, fiber, sugar, saturated fat, and sodium — progress at a glance.",
       "feature3.title": "Personal coach",
       "feature3.desc":
         "Chat that knows your goals, logs, and habits. Attach photos or PDFs for context.",
-      "feature4.title": "Recipes & quick items",
+      "feature4.title": "Quick recipes",
       "feature4.desc":
         "Save go-to meals once. Log them instantly from Home with a simple slash command.",
       "feature5.title": "Smart goals",
       "feature5.desc":
         "Targets tailored to your body, activity, and goal — fat loss, maintenance, muscle gain, or better habits.",
-      "feature6.title": "History & export",
+      "feature6.title": "Export data",
       "feature6.desc":
         "Browse any day on the calendar. Export meals, goals, recipes, and weight history as CSV anytime.",
       "nutrients.title": "Eight nutrients, one glance",
@@ -68,21 +65,18 @@
       "nutrients.sugar": "Sugar",
       "nutrients.satFat": "Sat. fat",
       "nutrients.sodium": "Sodium",
-      "privacy.tagline": "Your journal stays yours",
-      "privacy.title": "Private by design",
-      "privacy.lead": "Your nutrition journal stays on your iPhone — not our servers. Built for privacy under Canadian law.",
-      "privacy.item1.title": "On-device journal",
+      "privacy.title": "Your log stays on your iPhone",
+      "privacy.lead": "No account. No cloud journal. Just honest, on-device tracking.",
+      "privacy.item1.title": "On your iPhone",
       "privacy.item1.desc":
-        "Meals, goals, recipes, and weight history stay on your iPhone via Apple's local storage. No account required — we never receive your journal on our servers.",
-      "privacy.item2.title": "No ads, no data sales",
+        "Meals, goals, and history stay in Apple's local storage. We never receive your journal.",
+      "privacy.item2.title": "Export anytime",
       "privacy.item2.desc":
-        "Nutrition doesn't sell your information or use it for advertising. This site uses no tracking cookies or analytics scripts.",
-      "privacy.item3.title": "AI only when you ask",
+        "Download everything as CSV from Settings whenever you want a copy.",
+      "privacy.item3.title": "No ads. No tracking.",
       "privacy.item3.desc":
-        "Photo analysis and coaching send content to Google Gemini only when you tap those features. Nothing runs in the background.",
-      "privacy.item4.title": "You control your data",
-      "privacy.item4.desc":
-        "Export everything as CSV from Settings, or delete all app data by removing the app from your device.",
+        "We don't sell your data or show ads — in the app or on this site.",
+      "privacy.policyLink": "Read the full privacy policy →",
       "cta.title": "Ready to eat with clarity?",
       "cta.lead": "Coming soon to the App Store",
       "cta.badgeAlt": "Download on the App Store — coming soon",
@@ -111,15 +105,12 @@
       "hero.title2a": "Suivez chaque ",
       "hero.title2b": ".",
       "hero.lead":
-        "Photo, texte ou conversation — obtenez calories, protéines, glucides et cinq autres nutriments en quelques secondes. Sans chercher dans une base de données.",
-      "hero.highlight1": "8 nutriments",
-      "hero.highlight2": "Journal IA",
-      "hero.highlight3": "Reste sur iPhone",
+        "Photo, texte ou conversation — obtenez calories, protéines, glucides et cinq autres nutriments en quelques secondes.",
+      "hero.highlight1": "Journal IA",
+      "hero.highlight2": "Coach personnel",
+      "hero.highlight3": "8 nutriments",
       "hero.cta1": "Bientôt sur l'App Store",
       "hero.cta2": "Voir les fonctionnalités",
-      "hero.trust1": "Journal photo",
-      "hero.trust2": "Sur votre iPhone",
-      "hero.trust3": "Coach personnel",
       "hero.preview.chip": "Analyse IA",
       "hero.preview.meal": "Bol saumon et riz",
       "hero.preview.logged": "520 kcal · enregistré",
@@ -128,22 +119,22 @@
       "hero.preview.fat": "Lipides",
       "features.title": "Conçu pour la vraie vie",
       "features.sub": "Journalisation rapide, suivi approfondi, zéro encombrement.",
-      "feature1.title": "Journal alimentaire IA",
+      "feature1.title": "Journal IA",
       "feature1.desc":
         "Photo, caméra ou texte — obtenez une analyse nutritionnelle complète en quelques secondes. Sans recherche manuelle.",
-      "feature2.title": "8 nutriments, code couleur",
+      "feature2.title": "8 nutriments",
       "feature2.desc":
         "Calories, protéines, glucides, lipides, fibres, sucres, gras saturés et sodium — progrès en un coup d'œil.",
       "feature3.title": "Coach personnel",
       "feature3.desc":
         "Une conversation qui connaît vos objectifs, journaux et habitudes. Joignez photos ou PDF pour le contexte.",
-      "feature4.title": "Recettes et repas rapides",
+      "feature4.title": "Recettes rapides",
       "feature4.desc":
         "Enregistrez vos repas favoris une fois. Consignez-les instantanément depuis l'accueil avec une simple commande.",
       "feature5.title": "Objectifs intelligents",
       "feature5.desc":
         "Cibles adaptées à votre corps, activité et objectif — perte de gras, maintien, prise de muscle ou meilleures habitudes.",
-      "feature6.title": "Historique et export",
+      "feature6.title": "Export",
       "feature6.desc":
         "Consultez n'importe quel jour dans le calendrier. Exportez repas, objectifs, recettes et poids en CSV à tout moment.",
       "nutrients.title": "Huit nutriments, un coup d'œil",
@@ -158,21 +149,18 @@
       "nutrients.sugar": "Sucres",
       "nutrients.satFat": "Gras sat.",
       "nutrients.sodium": "Sodium",
-      "privacy.tagline": "Votre journal vous appartient",
-      "privacy.title": "Confidentialité intégrée",
-      "privacy.lead": "Votre journal nutritionnel reste sur votre iPhone — pas sur nos serveurs. Conçu pour la confidentialité, conformément aux lois canadiennes.",
-      "privacy.item1.title": "Journal sur l'appareil",
+      "privacy.title": "Votre journal reste sur votre iPhone",
+      "privacy.lead": "Aucun compte. Aucun journal dans le nuage. Un suivi honnête, sur l'appareil.",
+      "privacy.item1.title": "Sur votre iPhone",
       "privacy.item1.desc":
-        "Repas, objectifs, recettes et historique de poids restent sur votre iPhone via le stockage local d'Apple. Aucun compte requis — nous ne recevons jamais votre journal sur nos serveurs.",
-      "privacy.item2.title": "Pas de pub, pas de vente de données",
+        "Repas, objectifs et historique restent dans le stockage local d'Apple. Nous ne recevons jamais votre journal.",
+      "privacy.item2.title": "Exportez quand vous voulez",
       "privacy.item2.desc":
-        "Nutrition ne vend pas vos renseignements et ne les utilise pas à des fins publicitaires. Ce site n'utilise aucun témoin de suivi ni script d'analyse.",
-      "privacy.item3.title": "IA seulement sur demande",
+        "Téléchargez tout en CSV depuis Réglages, quand vous en avez besoin.",
+      "privacy.item3.title": "Pas de pub. Pas de suivi.",
       "privacy.item3.desc":
-        "L'analyse photo et le coaching envoient du contenu à Google Gemini seulement lorsque vous utilisez ces fonctions. Rien ne s'exécute en arrière-plan.",
-      "privacy.item4.title": "Vous contrôlez vos données",
-      "privacy.item4.desc":
-        "Exportez tout en CSV depuis Réglages, ou supprimez toutes les données en retirant l'app de votre appareil.",
+        "Nous ne vendons pas vos données et n'affichons pas de publicité — dans l'app ni sur ce site.",
+      "privacy.policyLink": "Lire la politique de confidentialité →",
       "cta.title": "Prêt à manger en toute clarté?",
       "cta.lead": "Bientôt sur l'App Store",
       "cta.badgeAlt": "Télécharger dans l'App Store — bientôt disponible",
@@ -388,7 +376,7 @@
       btn.setAttribute("aria-pressed", isActive ? "true" : "false");
     });
 
-    document.querySelectorAll(".lang-toggle").forEach(function (group) {
+    document.querySelectorAll(".lang-switch, .lang-toggle").forEach(function (group) {
       group.setAttribute("data-active-lang", lang);
     });
 
@@ -411,7 +399,7 @@
   }
 
   function initLangToggleKeyboard() {
-    document.querySelectorAll(".lang-toggle").forEach(function (group) {
+    document.querySelectorAll(".lang-switch, .lang-toggle").forEach(function (group) {
       group.addEventListener("keydown", function (event) {
         var buttons = group.querySelectorAll(".lang-btn");
         var currentIndex = Array.prototype.findIndex.call(buttons, function (btn) {
