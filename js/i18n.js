@@ -43,7 +43,7 @@
       "feature2.title": "8 nutrients, color-coded",
       "feature2.desc":
         "Calories, protein, carbs, fat, fiber, sugar, saturated fat, and sodium — progress at a glance.",
-      "feature3.title": "Personal coach",
+      "feature3.title": "Coach",
       "feature3.desc":
         "Chat that knows your goals, logs, and habits. Attach photos or PDFs for context.",
       "feature4.title": "Recipes & quick items",
@@ -129,7 +129,7 @@
       "feature2.title": "8 nutriments, code couleur",
       "feature2.desc":
         "Calories, protéines, glucides, lipides, fibres, sucres, gras saturés et sodium — progrès en un coup d'œil.",
-      "feature3.title": "Coach personnel",
+      "feature3.title": "Coach",
       "feature3.desc":
         "Une conversation qui connaît vos objectifs, journaux et habitudes. Joignez photos ou PDF pour le contexte.",
       "feature4.title": "Recettes et repas rapides",

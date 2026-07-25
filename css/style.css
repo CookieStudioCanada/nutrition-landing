@@ -204,12 +204,6 @@ body {
   min-height: 100dvh;
 }
 
-#nutrients.page-screen {
-  min-height: auto;
-  padding-top: 3rem;
-  padding-bottom: 3rem;
-}
-
 .footer-brand-row {
   display: contents;
 }
@@ -314,32 +308,8 @@ body {
   line-height: 1.6;
   max-width: 34rem;
   margin-bottom: 0;
-}
-
-.hero-highlights {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-  margin-top: 1.15rem;
-}
-
-.hero-highlights li {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.35rem;
-  font-size: 0.78rem;
-  font-weight: 600;
-  color: var(--text);
-  background: rgba(255, 255, 255, 0.82);
-  border: 1px solid rgba(0, 0, 0, 0.06);
-  padding: 0.38rem 0.72rem;
-  border-radius: 999px;
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
-}
-
-.hero-highlights i {
-  color: var(--accent);
-  font-size: 0.82rem;
+  text-align: justify;
+  hyphens: auto;
 }
 
 .hero-actions {
@@ -370,26 +340,6 @@ body {
   color: var(--text);
 }
 
-.hero-trust {
-  display: none;
-  flex-wrap: wrap;
-  gap: 0.5rem 1rem;
-  margin-top: 1.25rem;
-}
-
-.hero-trust li {
-  font-size: 0.82rem;
-  color: var(--text-muted);
-  display: flex;
-  align-items: center;
-  gap: 0.4rem;
-}
-
-.hero-trust i {
-  color: var(--accent);
-  font-size: 1rem;
-}
-
 .hero-title em {
   font-style: normal;
   color: var(--accent);
@@ -397,6 +347,12 @@ body {
 
 .hero-preview-col {
   min-width: 0;
+}
+
+@media (max-width: 991.98px) {
+  .hero-preview-col {
+    display: none !important;
+  }
 }
 
 .hero-mobile-preview {
@@ -429,22 +385,6 @@ body {
 
 .hero-preview-photo .demo-food-plate {
   transform: scale(0.92);
-}
-
-.hero-preview-chip {
-  position: absolute;
-  top: 0.75rem;
-  right: 0.75rem;
-  display: inline-flex;
-  align-items: center;
-  gap: 0.3rem;
-  padding: 0.28rem 0.6rem;
-  border-radius: 999px;
-  background: rgba(255, 255, 255, 0.92);
-  color: var(--accent-dark);
-  font-size: 0.68rem;
-  font-weight: 700;
-  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
 }
 
 .hero-preview-body {
@@ -639,6 +579,7 @@ body {
 .section-header {
   max-width: 600px;
   margin: 0 auto 3rem;
+  text-align: justify;
 }
 
 .section-header h2 {
@@ -646,10 +587,25 @@ body {
   font-weight: 800;
   letter-spacing: -0.02em;
   margin-bottom: 0.75rem;
+  text-align: justify;
+  hyphens: auto;
+}
+
+.section-header p {
+  text-align: justify;
+  hyphens: auto;
 }
 
 .lead-sm {
   font-size: 1.05rem;
+  text-align: justify;
+  hyphens: auto;
+}
+
+.nutrients-copy h2,
+#privacy h2 {
+  text-align: justify;
+  hyphens: auto;
 }
 
 /* Feature cards */
@@ -692,6 +648,10 @@ body {
   line-height: 1.6;
   text-align: justify;
   hyphens: auto;
+}
+
+.feature-card-coach h3 {
+  font-size: 0.95rem;
 }
 
 /* Nutrient dashboard */
@@ -770,7 +730,7 @@ body {
   background: linear-gradient(135deg, #f0fdf4, #e8f5e9);
   border-radius: var(--radius);
   padding: 4rem 2rem;
-  text-align: center;
+  text-align: justify;
 }
 
 .privacy-icon-wrap {
@@ -783,6 +743,8 @@ body {
   font-size: 1.25rem;
   font-weight: 700;
   margin-bottom: 0;
+  text-align: justify;
+  hyphens: auto;
 }
 
 .privacy-list {
@@ -813,11 +775,14 @@ body {
   display: block;
   font-size: 1rem;
   margin-bottom: 0.25rem;
+  text-align: justify;
 }
 
 .privacy-list span {
   font-size: 0.92rem;
   color: var(--text-muted);
+  text-align: justify;
+  hyphens: auto;
 }
 
 /* CTA */
@@ -1017,15 +982,6 @@ body {
     background: var(--accent-dark);
   }
 
-  .hero-preview-col {
-    display: none;
-  }
-
-  #nutrients.page-screen {
-    padding-top: 2rem;
-    padding-bottom: 2rem;
-  }
-
   .hero-shell {
     padding-top: 5rem;
     padding-bottom: 1.5rem;
@@ -1052,10 +1008,6 @@ body {
     font-size: 0.98rem;
     margin-bottom: 0;
     line-height: 1.65;
-  }
-
-  .hero-highlights {
-    margin-top: 0;
   }
 
   .hero-actions {
@@ -1123,6 +1075,10 @@ body {
     line-height: 1.25;
   }
 
+  #features .feature-card-coach h3 {
+    font-size: 0.72rem;
+  }
+
   #features .feature-card p {
     font-size: 0.74rem;
     line-height: 1.45;
@@ -1169,11 +1125,7 @@ body {
   }
 
   #nutrients .row {
-    --bs-gutter-y: 0.75rem;
-  }
-
-  #nutrients.page-screen {
-    justify-content: flex-start;
+    --bs-gutter-y: 1.25rem;
   }
 
   .nutrients-copy h2 {
@@ -1256,13 +1208,6 @@ body {
     padding: 5.5rem 0 2rem;
   }
 
-  #nutrients.page-screen {
-    min-height: 100svh;
-    min-height: 100dvh;
-    padding-top: 5.5rem;
-    padding-bottom: 2rem;
-  }
-
   .footer-brand-row {
     display: contents;
   }
@@ -1281,60 +1226,22 @@ body {
     padding-right: 1.5rem;
   }
 
-  .hero-highlights {
-    display: none;
-  }
-
-  .hero-trust {
-    display: flex;
-    flex-direction: column;
-    gap: 0.55rem;
-  }
-
-  .cta-section.page-screen-end {
-    background: var(--bg);
-    color: var(--text);
-  }
-
   .cta-shell {
     min-height: 100svh;
     min-height: 100dvh;
     justify-content: center;
-    padding-top: 5.5rem;
-    padding-bottom: 2rem;
+    padding-top: calc(5.5rem + env(safe-area-inset-top, 0px));
+    padding-bottom: max(2rem, env(safe-area-inset-bottom));
+    background: linear-gradient(160deg, #2ecc71 0%, var(--accent) 42%, var(--accent-dark) 100%);
   }
 
   .cta-card {
-    background: linear-gradient(135deg, var(--accent) 0%, var(--accent-dark) 100%);
-    color: #fff;
-    border-radius: 24px;
-    padding: 3rem 2rem;
-    max-width: 640px;
-    box-shadow: 0 20px 50px rgba(30, 126, 52, 0.22);
-  }
-
-  .cta-mark {
-    background: rgba(255, 255, 255, 0.16);
+    max-width: 560px;
   }
 
   .cta-footer {
     max-width: none;
     margin-top: 2rem;
-    border-top-color: rgba(0, 0, 0, 0.06);
-  }
-
-  .cta-footer .footer-brand,
-  .cta-footer .footer-copy,
-  .cta-footer .footer-contact {
-    color: var(--text-muted);
-  }
-
-  .cta-footer .footer-contact:hover {
-    color: var(--accent);
-  }
-
-  .hero-trust li {
-    font-size: 0.9rem;
   }
 
   .btn-hero-primary,
@@ -1429,11 +1336,6 @@ body {
     font-size: 0.92rem;
   }
 
-  .hero-highlights li {
-    font-size: 0.72rem;
-    padding: 0.34rem 0.62rem;
-  }
-
   .hero-actions {
     flex-direction: column;
     gap: 0.75rem;
@@ -1472,15 +1374,7 @@ body {
   }
 
   .nutrient-row {
-    grid-template-columns: 50px minmax(0, 1fr) auto;
-    gap: 0.35rem;
-  }
-
-  .nutrient-name {
-    font-size: 0.68rem;
-  }
-
-  .nutrient-nums {
-    font-size: 0.64rem;
+    grid-template-columns: 58px minmax(0, 1fr) auto;
+    gap: 0.45rem;
   }
 }
