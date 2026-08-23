@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" data-i18n="meta.description" content="Nutrition — AI-powered meal logging, smart goals, and a personal coach. Track 8 nutrients. Your data stays on your device.">
+  <meta name="description" data-i18n="meta.description" content="Nutrition — snap a photo of your meal and it's logged. AI nutrition tracking with a built-in coach. Your data stays on your iPhone.">
   <meta name="theme-color" content="#effdf3">
-  <title data-i18n="meta.title">Nutrition — Log smarter. Hit your targets.</title>
+  <title data-i18n="meta.title">Nutrition — Snap your meal. It's logged.</title>
   <link rel="alternate" hreflang="en-CA" href="./" id="hreflang-en">
   <link rel="alternate" hreflang="fr-CA" href="./?lang=fr" id="hreflang-fr">
   <link rel="alternate" hreflang="x-default" href="./" id="hreflang-default">
@@ -17,36 +17,24 @@
 <body>
 
   <!-- Navbar -->
-  <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+  <nav class="navbar fixed-top" id="mainNav">
     <div class="container">
       <a class="navbar-brand fw-bold" href="index.html" data-locale-link="index.html">
         <span class="brand-icon">🍎</span> Nutrition
       </a>
-      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse" id="navMenu">
-        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
-          <li class="nav-item"><a class="nav-link" href="#features" data-i18n="nav.features">Features</a></li>
-          <li class="nav-item"><a class="nav-link" href="#nutrients" data-i18n="nav.nutrients">Nutrients</a></li>
-          <li class="nav-item"><a class="nav-link" href="help.html" data-locale-link="help.html" data-i18n="nav.help">Help</a></li>
-          <li class="nav-item"><a class="nav-link" href="#privacy" data-i18n="nav.privacy">Privacy</a></li>
-          <li class="nav-item">
-            <div class="lang-switch" role="group" data-i18n-aria="lang.toggle" data-active-lang="en" aria-label="Language">
-              <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
-              <button type="button" class="lang-btn" data-lang="fr" aria-pressed="false">FR</button>
-            </div>
-          </li>
-          <li class="nav-item">
-            <a class="btn btn-success btn-sm px-3 ms-lg-2" href="#download" data-i18n="nav.getApp">Get the app</a>
-          </li>
-        </ul>
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" data-i18n-aria="lang.toggle" data-active-lang="en" aria-label="Language">
+          <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">ENG</button>
+          <span class="lang-sep" aria-hidden="true">/</span>
+          <button type="button" class="lang-btn" data-lang="fr" aria-pressed="false">FR</button>
+        </div>
+        <a class="btn btn-success btn-sm px-3" href="#download" data-i18n="nav.getApp">Get the app</a>
       </div>
     </div>
   </nav>
 
-  <!-- Hero -->
-  <header class="hero page-screen" id="top">
+  <!-- Hero — the why -->
+  <header class="hero" id="top">
     <div class="hero-bg" aria-hidden="true">
       <span class="hero-orb hero-orb-1"></span>
       <span class="hero-orb hero-orb-2"></span>
@@ -55,18 +43,13 @@
       <div class="row align-items-center g-4 g-xl-5">
         <div class="col-lg-6 hero-copy">
           <h1 class="hero-title">
-            <span class="hero-title-line" data-i18n="hero.title1">Snap a meal.</span>
-            <span class="hero-title-line"><span data-i18n="hero.title2a">Track every </span><em>macro</em><span data-i18n="hero.title2b">.</span></span>
+            <span class="hero-title-line" data-i18n="hero.title1">Snap your meal.</span>
+            <span class="hero-title-line"><em data-i18n="hero.title2">It's logged.</em></span>
           </h1>
-          <p class="hero-lead" data-i18n="hero.lead">Photo, text, or chat — get calories, protein, carbs, and five more nutrients in seconds.</p>
-          <ul class="hero-highlights list-unstyled mb-0" aria-label="Key features">
-            <li><i class="bi bi-camera-fill" aria-hidden="true"></i> <span data-i18n="hero.highlight1">AI logging</span></li>
-            <li><i class="bi bi-robot" aria-hidden="true"></i> <span data-i18n="hero.highlight2">Personal coach</span></li>
-            <li><i class="bi bi-bar-chart-fill" aria-hidden="true"></i> <span data-i18n="hero.highlight3">8 nutrients</span></li>
-          </ul>
+          <p class="hero-lead" data-i18n="hero.lead">The AI food journal with a built-in coach. No databases, no weighing, no math.</p>
           <div class="hero-actions">
-            <a class="btn btn-success btn-hero-primary" href="#download" data-i18n="hero.cta1">Coming to App Store</a>
-            <a class="btn btn-outline-secondary btn-hero-secondary" href="#features" data-i18n="hero.cta2">See features</a>
+            <a class="btn btn-success btn-hero-primary" href="#download" data-i18n="hero.cta1">Join the waitlist</a>
+            <a class="btn btn-hero-ghost" href="#why" data-i18n="hero.cta2">See why ↓</a>
           </div>
         </div>
         <div class="col-lg-6 hero-preview-col">
@@ -106,165 +89,71 @@
     </div>
   </header>
 
-  <!-- Features -->
-  <section class="section page-screen" id="features">
-    <div class="container">
-      <div class="section-header text-center">
-        <h2 data-i18n="features.title">Built for real life</h2>
-        <p class="text-secondary" data-i18n="features.sub">Quick logging, deep tracking, zero clutter.</p>
-      </div>
-      <div class="row g-4">
-        <div class="col-6 col-lg-4">
-          <article class="feature-card h-100">
-            <div class="feature-icon bg-success-subtle text-success"><i class="bi bi-camera-fill"></i></div>
-            <h3 data-i18n="feature1.title">AI logging</h3>
-            <p data-i18n="feature1.desc">Photo, camera, or text — get a full nutrition breakdown in seconds. No manual database hunting.</p>
-          </article>
-        </div>
-        <div class="col-6 col-lg-4">
-          <article class="feature-card h-100">
-            <div class="feature-icon bg-warning-subtle text-warning"><i class="bi bi-bar-chart-fill"></i></div>
-            <h3 data-i18n="feature2.title">8 nutrients</h3>
-            <p data-i18n="feature2.desc">Calories, protein, carbs, fat, fiber, sugar, saturated fat, and sodium — progress at a glance.</p>
-          </article>
-        </div>
-        <div class="col-6 col-lg-4">
-          <article class="feature-card h-100">
-            <div class="feature-icon bg-primary-subtle text-primary"><i class="bi bi-robot"></i></div>
-            <h3 data-i18n="feature3.title">Personal coach</h3>
-            <p data-i18n="feature3.desc">Chat that knows your goals, logs, and habits. Attach photos or PDFs for context.</p>
-          </article>
-        </div>
-        <div class="col-6 col-lg-4">
-          <article class="feature-card h-100">
-            <div class="feature-icon bg-purple-subtle text-purple"><i class="bi bi-journal-bookmark-fill"></i></div>
-            <h3 data-i18n="feature4.title">Quick recipes</h3>
-            <p data-i18n="feature4.desc">Save go-to meals once. Log them instantly from Home with a simple slash command.</p>
-          </article>
-        </div>
-        <div class="col-6 col-lg-4">
-          <article class="feature-card h-100">
-            <div class="feature-icon bg-danger-subtle text-danger"><i class="bi bi-bullseye"></i></div>
-            <h3 data-i18n="feature5.title">Smart goals</h3>
-            <p data-i18n="feature5.desc">Targets tailored to your body, activity, and goal — fat loss, maintenance, muscle gain, or better habits.</p>
-          </article>
-        </div>
-        <div class="col-6 col-lg-4">
-          <article class="feature-card h-100">
-            <div class="feature-icon bg-info-subtle text-info"><i class="bi bi-file-earmark-arrow-down"></i></div>
-            <h3 data-i18n="feature6.title">Export data</h3>
-            <p data-i18n="feature6.desc">Browse any day on the calendar. Export meals, goals, recipes, and weight history as CSV anytime.</p>
-          </article>
-        </div>
-      </div>
+  <!-- The pain -->
+  <section class="section pain-section" id="why">
+    <div class="container pain-shell">
+      <p class="section-kicker" data-i18n="pain.kicker">The problem</p>
+      <h2 class="pain-title" data-i18n="pain.title">Tracking food feels like homework.</h2>
+      <ul class="pain-list list-unstyled">
+        <li class="pain-line"><span class="pain-x">✕</span> <s data-i18n="pain.item1">Searching a database for “1 cup rice, cooked”</s></li>
+        <li class="pain-line"><span class="pain-x">✕</span> <s data-i18n="pain.item2">Weighing chicken breast at 8 a.m.</s></li>
+        <li class="pain-line"><span class="pain-x">✕</span> <s data-i18n="pain.item3">Giving up 3 days later</s></li>
+      </ul>
     </div>
   </section>
 
-  <!-- Nutrients dashboard -->
-  <section class="section section-alt page-screen" id="nutrients">
-    <div class="container">
-      <div class="row align-items-center g-5">
-        <div class="col-lg-5 nutrients-copy">
-          <h2 data-i18n="nutrients.title">Eight nutrients, one glance</h2>
-          <p class="text-secondary lead-sm mb-0" data-i18n="nutrients.lead">Color-coded progress on Home and History — green on track, warming as you near your limit.</p>
+  <!-- The painkillers -->
+  <section class="section fix-section" id="how">
+    <div class="container fix-shell">
+      <p class="section-kicker" data-i18n="fix.kicker">The fix</p>
+      <h2 class="fix-title" data-i18n="fix.title">So we removed the homework.</h2>
+      <div class="fix-rows">
+        <div class="fix-row">
+          <span class="fix-emoji" aria-hidden="true">📸</span>
+          <div>
+            <h3 data-i18n="fix.item1.title">Snap it</h3>
+            <p data-i18n="fix.item1.desc">One photo: calories, protein, and more, logged in seconds. Typing or talking works too.</p>
+          </div>
         </div>
-        <div class="col-lg-7">
-          <div class="nutrient-dashboard">
-            <div class="nutrient-dashboard-header">
-              <span data-i18n="nutrients.today">Today's progress</span>
-              <span class="nutrient-dashboard-date">Tuesday, Jul 14</span>
-            </div>
-            <div class="nutrient-rows">
-              <div class="nutrient-row">
-                <span class="nutrient-name" data-i18n="nutrients.calories">Calories</span>
-                <div class="nutrient-track"><div class="nutrient-fill fill-green" style="width:71%"></div></div>
-                <span class="nutrient-nums">1,420 <small>/ 2,000</small></span>
-              </div>
-              <div class="nutrient-row">
-                <span class="nutrient-name" data-i18n="nutrients.protein">Protein</span>
-                <div class="nutrient-track"><div class="nutrient-fill fill-green" style="width:82%"></div></div>
-                <span class="nutrient-nums">98g <small>/ 120g</small></span>
-              </div>
-              <div class="nutrient-row">
-                <span class="nutrient-name" data-i18n="nutrients.carbs">Carbs</span>
-                <div class="nutrient-track"><div class="nutrient-fill fill-yellow" style="width:76%"></div></div>
-                <span class="nutrient-nums">142g <small>/ 185g</small></span>
-              </div>
-              <div class="nutrient-row">
-                <span class="nutrient-name" data-i18n="nutrients.fat">Fat</span>
-                <div class="nutrient-track"><div class="nutrient-fill fill-orange" style="width:68%"></div></div>
-                <span class="nutrient-nums">48g <small>/ 70g</small></span>
-              </div>
-              <div class="nutrient-row">
-                <span class="nutrient-name" data-i18n="nutrients.fiber">Fiber</span>
-                <div class="nutrient-track"><div class="nutrient-fill fill-green" style="width:55%"></div></div>
-                <span class="nutrient-nums">18g <small>/ 32g</small></span>
-              </div>
-              <div class="nutrient-row">
-                <span class="nutrient-name" data-i18n="nutrients.sugar">Sugar</span>
-                <div class="nutrient-track"><div class="nutrient-fill fill-yellow" style="width:62%"></div></div>
-                <span class="nutrient-nums">38g <small>/ 60g</small></span>
-              </div>
-              <div class="nutrient-row">
-                <span class="nutrient-name" data-i18n="nutrients.satFat">Sat. fat</span>
-                <div class="nutrient-track"><div class="nutrient-fill fill-orange" style="width:44%"></div></div>
-                <span class="nutrient-nums">11g <small>/ 25g</small></span>
-              </div>
-              <div class="nutrient-row">
-                <span class="nutrient-name" data-i18n="nutrients.sodium">Sodium</span>
-                <div class="nutrient-track"><div class="nutrient-fill fill-red" style="width:88%"></div></div>
-                <span class="nutrient-nums">1,760mg <small>/ 2,000mg</small></span>
-              </div>
-            </div>
+        <div class="fix-row">
+          <span class="fix-emoji" aria-hidden="true">💬</span>
+          <div>
+            <h3 data-i18n="fix.item2.title">Ask your coach</h3>
+            <p data-i18n="fix.item2.desc">A chat that knows your goals, meals, and habits; it even reads restaurant menus. Ask anything, from “what should I order?” to “how was my week?”</p>
+          </div>
+        </div>
+        <div class="fix-row">
+          <span class="fix-emoji" aria-hidden="true">❤️</span>
+          <div>
+            <h3 data-i18n="fix.item4.title">Log favorites in one tap</h3>
+            <p data-i18n="fix.item4.desc">Your morning coffee, your go-to lunch: saved once, logged instantly. Your recent meals are always one tap away too.</p>
+          </div>
+        </div>
+        <div class="fix-row">
+          <span class="fix-emoji" aria-hidden="true">🎯</span>
+          <div>
+            <h3 data-i18n="fix.item5.title">Get goals that fit you</h3>
+            <p data-i18n="fix.item5.desc">Daily targets set from your body, activity, and goal. No guessing; when your profile changes, your targets follow.</p>
+          </div>
+        </div>
+        <div class="fix-row">
+          <span class="fix-emoji" aria-hidden="true">📅</span>
+          <div>
+            <h3 data-i18n="fix.item3.title">Track your history</h3>
+            <p data-i18n="fix.item3.desc">Color-coded progress through the day: green means you're on track. Open the calendar to revisit any day you've logged.</p>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Privacy -->
-  <section class="section section-trust page-screen" id="privacy">
-    <div class="container">
-      <div class="trust-header text-center">
-        <h2 data-i18n="privacy.title">Your log stays on your iPhone</h2>
-        <p class="text-secondary lead-sm mb-0" data-i18n="privacy.lead">No account. No cloud journal. Just honest, on-device tracking.</p>
-      </div>
-      <div class="row g-3 g-lg-4 trust-grid">
-        <div class="col-md-4">
-          <article class="trust-card">
-            <div class="trust-card-icon bg-success-subtle text-success"><i class="bi bi-phone-fill"></i></div>
-            <h3 data-i18n="privacy.item1.title">On your iPhone</h3>
-            <p data-i18n="privacy.item1.desc">Meals, goals, and history stay in Apple's local storage. We never receive your journal.</p>
-          </article>
-        </div>
-        <div class="col-md-4">
-          <article class="trust-card">
-            <div class="trust-card-icon bg-info-subtle text-info"><i class="bi bi-file-earmark-arrow-down"></i></div>
-            <h3 data-i18n="privacy.item2.title">Export anytime</h3>
-            <p data-i18n="privacy.item2.desc">Download everything as CSV from Settings whenever you want a copy.</p>
-          </article>
-        </div>
-        <div class="col-md-4">
-          <article class="trust-card">
-            <div class="trust-card-icon bg-secondary-subtle text-secondary"><i class="bi bi-eye-slash-fill"></i></div>
-            <h3 data-i18n="privacy.item3.title">No ads. No tracking.</h3>
-            <p data-i18n="privacy.item3.desc">We don't sell your data or show ads — in the app or on this site.</p>
-          </article>
-        </div>
-      </div>
-      <p class="trust-policy text-center mb-0">
-        <a href="privacy.html" data-locale-link="privacy.html" data-i18n="privacy.policyLink">Read the full privacy policy →</a>
-      </p>
-    </div>
-  </section>
-
   <!-- Download CTA -->
-  <section class="section cta-section page-screen page-screen-end" id="download">
+  <section class="section cta-section" id="download">
     <div class="container cta-shell">
       <div class="cta-body">
         <div class="cta-card fade-in">
           <span class="cta-mark">🍎</span>
-          <h2 data-i18n="cta.title">Ready to eat with clarity?</h2>
+          <h2 data-i18n="cta.title">Be first to try it.</h2>
           <p class="cta-lead mb-0" data-i18n="cta.lead">Coming soon to the App Store</p>
           <div class="cta-actions">
             <form class="waitlist-form" action="https://formsubmit.co/cookietechnologiescanada@gmail.com" method="POST">
@@ -296,8 +185,6 @@
     </div>
   </section>
 
-  <!-- Bootstrap 5.3.3 (CDN) -->
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
   <script src="js/i18n.js"></script>
   <script src="js/main.js"></script>
 </body>

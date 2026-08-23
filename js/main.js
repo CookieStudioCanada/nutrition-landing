@@ -21,22 +21,8 @@
   window.addEventListener("scroll", onScroll, { passive: true });
   onScroll();
 
-  var navLinks = document.querySelectorAll("#navMenu .nav-link, #navMenu .btn");
-  var navCollapse = document.getElementById("navMenu");
-
-  navLinks.forEach(function (link) {
-    link.addEventListener("click", function () {
-      if (navCollapse && navCollapse.classList.contains("show")) {
-        var toggler = document.querySelector(".navbar-toggler");
-        if (toggler) {
-          toggler.click();
-        }
-      }
-    });
-  });
-
   var fadeTargets = document.querySelectorAll(
-    ".feature-card, .nutrient-dashboard, .privacy-visual, .cta-card"
+    ".pain-line, .fix-row, .cta-card"
   );
 
   fadeTargets.forEach(function (el) {
@@ -59,16 +45,9 @@
     observer.observe(el);
   });
 
-  document.querySelectorAll(".feature-card").forEach(function (card, i) {
-    card.style.transitionDelay = i * 0.07 + "s";
+  document.querySelectorAll(".pain-line, .fix-row").forEach(function (el, i) {
+    el.style.transitionDelay = (i % 3) * 0.12 + "s";
   });
-
-  var appStoreLink = document.querySelector(".app-store-badge-link");
-  if (appStoreLink) {
-    appStoreLink.addEventListener("click", function (e) {
-      e.preventDefault();
-    });
-  }
 
   var heroPreviewCard = document.querySelector(".hero-preview-card");
   if (heroPreviewCard && "IntersectionObserver" in window) {
