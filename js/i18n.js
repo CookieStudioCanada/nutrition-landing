@@ -22,8 +22,8 @@
       "hero.cta1": "Join the waitlist",
       "hero.cta2": "See why ↓",
       "hero.preview.chip": "AI scan",
-      "hero.preview.meal": "Salmon rice bowl",
-      "hero.preview.logged": "520 kcal · logged",
+      "hero.preview.meal": "Spicy ramen bowl",
+      "hero.preview.logged": "680 kcal · logged",
       "hero.preview.protein": "Protein",
       "hero.preview.carbs": "Carbs",
       "hero.preview.fat": "Fat",
@@ -39,7 +39,7 @@
         "One photo: calories, protein, and more, logged in seconds. Typing or talking works too.",
       "fix.item2.title": "Ask your coach",
       "fix.item2.desc":
-        "A chat that knows your goals, meals, and habits; it even reads restaurant menus. Ask anything, from “what should I order?” to “how was my week?”",
+        "It knows your goals, meals, and habits; it even reads restaurant menus. Ask anything, from “what should I order?” to “how was my week?”",
       "fix.item4.title": "Log favorites in one tap",
       "fix.item4.desc":
         "Your morning coffee, your go-to lunch: saved once, logged instantly. Your recent meals are always one tap away too.",
@@ -78,8 +78,8 @@
       "hero.cta1": "Rejoindre la liste d'attente",
       "hero.cta2": "Voir pourquoi ↓",
       "hero.preview.chip": "Analyse IA",
-      "hero.preview.meal": "Bol saumon et riz",
-      "hero.preview.logged": "520 kcal · enregistré",
+      "hero.preview.meal": "Bol de ramen épicé",
+      "hero.preview.logged": "680 kcal · enregistré",
       "hero.preview.protein": "Protéines",
       "hero.preview.carbs": "Glucides",
       "hero.preview.fat": "Lipides",
@@ -95,7 +95,7 @@
         "Calories, protéines et plus encore, notées en quelques secondes. Écrire ou dicter, ça marche aussi.",
       "fix.item2.title": "Demandez à votre coach",
       "fix.item2.desc":
-        "Un chat qui connaît vos objectifs, vos repas et vos habitudes; il lit même les menus de resto. Demandez-lui n'importe quoi : « je commande quoi? » ou « comment a été ma semaine? »",
+        "Il connaît vos objectifs, vos repas et vos habitudes; il lit même les menus de resto. Demandez-lui n'importe quoi : « je commande quoi? » ou « comment a été ma semaine? »",
       "fix.item4.title": "Vos favoris en un tap",
       "fix.item4.desc":
         "Votre café du matin, votre lunch habituel : enregistrés une fois, notés instantanément. Vos repas récents sont toujours à portée de main.",

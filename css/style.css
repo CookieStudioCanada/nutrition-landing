@@ -1,16 +1,16 @@
 /* Nutrition landing page */
 
 :root {
-  --accent: #28a745;
-  --accent-dark: #1e7e34;
-  --accent-light: #d4edda;
+  --accent: #128a7d;
+  --accent-dark: #0d6e63;
+  --accent-light: #d4f0ec;
   --text: #1a1a1a;
   --text-muted: #6c757d;
   --bg: #ffffff;
   --bg-alt: #f8faf9;
   --card-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
   --radius: 16px;
-  --green: #28a745;
+  --green: #128a7d;
   --yellow: #ffc107;
   --orange: #fd7e14;
   --red: #dc3545;
@@ -23,7 +23,7 @@
 
 html {
   overflow-x: clip;
-  background: #effdf3;
+  background: #eef8f6;
   scroll-behavior: smooth;
 }
 
@@ -144,16 +144,16 @@ body {
   position: relative;
   overflow: hidden;
   isolation: isolate;
-  background: #effdf3;
+  background: #eef8f6;
 }
 
 .hero-bg {
   position: absolute;
   inset: 0;
   background:
-    radial-gradient(circle at 85% 12%, rgba(40, 167, 69, 0.22) 0%, transparent 42%),
-    radial-gradient(circle at 10% 88%, rgba(40, 167, 69, 0.14) 0%, transparent 38%),
-    linear-gradient(165deg, #effdf3 0%, #ffffff 48%, #f4fbf6 100%);
+    radial-gradient(circle at 85% 12%, rgba(18, 138, 125, 0.22) 0%, transparent 42%),
+    radial-gradient(circle at 10% 88%, rgba(18, 138, 125, 0.14) 0%, transparent 38%),
+    linear-gradient(165deg, #eef8f6 0%, #ffffff 48%, #f3faf8 100%);
   z-index: 0;
   overflow: hidden;
 }
@@ -169,7 +169,7 @@ body {
   height: min(420px, 55vw);
   top: -12%;
   right: -8%;
-  background: radial-gradient(circle, rgba(40, 167, 69, 0.18) 0%, transparent 68%);
+  background: radial-gradient(circle, rgba(18, 138, 125, 0.18) 0%, transparent 68%);
 }
 
 .hero-orb-2 {
@@ -177,7 +177,7 @@ body {
   height: min(280px, 40vw);
   bottom: 8%;
   left: -6%;
-  background: radial-gradient(circle, rgba(40, 167, 69, 0.12) 0%, transparent 70%);
+  background: radial-gradient(circle, rgba(18, 138, 125, 0.12) 0%, transparent 70%);
 }
 
 .hero-shell {
@@ -210,6 +210,37 @@ body {
   line-height: 1.6;
   max-width: 30rem;
   margin-bottom: 0;
+}
+
+.hero-proof {
+  display: none;
+}
+
+.hero-proof-thumb {
+  width: 56px;
+  height: 56px;
+  flex-shrink: 0;
+  border-radius: 14px;
+  object-fit: cover;
+  object-position: center;
+  background: #111;
+}
+
+.hero-proof-copy {
+  min-width: 0;
+}
+
+.hero-proof-copy strong {
+  display: block;
+  font-size: 0.95rem;
+  line-height: 1.25;
+}
+
+.hero-proof-copy span {
+  display: block;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  margin-top: 0.15rem;
 }
 
 .hero-actions {
@@ -269,13 +300,17 @@ body {
 
 .hero-preview-photo {
   position: relative;
-  height: 148px;
-  background: linear-gradient(145deg, #fff8f0, #ffe8d6);
+  background: #111;
   overflow: hidden;
 }
 
-.hero-preview-photo .demo-food-plate {
-  transform: scale(0.92);
+.hero-preview-img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1024 / 897;
+  object-fit: contain;
+  object-position: center;
+  display: block;
 }
 
 .hero-preview-chip {
@@ -370,56 +405,6 @@ body {
   50% { transform: rotate(-1.5deg) translateY(-8px); }
 }
 
-.demo-food-plate {
-  position: absolute;
-  inset: 0;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.food-item {
-  position: absolute;
-  border-radius: 50%;
-}
-
-.food-salmon {
-  width: 72px;
-  height: 36px;
-  background: linear-gradient(135deg, #e8927c, #c45c3e);
-  border-radius: 40% 40% 30% 30%;
-  top: 38%;
-  left: 28%;
-  transform: rotate(-12deg);
-}
-
-.food-rice {
-  width: 64px;
-  height: 64px;
-  background: radial-gradient(circle, #fff 30%, #f0ebe3 70%);
-  top: 32%;
-  right: 22%;
-  box-shadow: inset 0 0 8px rgba(0, 0, 0, 0.06);
-}
-
-.food-greens {
-  width: 48px;
-  height: 32px;
-  background: linear-gradient(135deg, #6aab5a, #4a8c3a);
-  border-radius: 50% 50% 40% 40%;
-  bottom: 28%;
-  left: 32%;
-}
-
-.food-avocado {
-  width: 28px;
-  height: 34px;
-  background: linear-gradient(180deg, #5a8f3c, #3d6b28);
-  border-radius: 50% 50% 45% 45%;
-  bottom: 30%;
-  right: 30%;
-}
-
 .demo-viewfinder span {
   position: absolute;
   width: 18px;
@@ -439,7 +424,7 @@ body {
   right: 10%;
   height: 2px;
   background: linear-gradient(90deg, transparent, var(--accent), transparent);
-  box-shadow: 0 0 12px rgba(40, 167, 69, 0.6);
+  box-shadow: 0 0 12px rgba(18, 138, 125, 0.6);
   animation: scan 2.8s ease-in-out infinite;
   z-index: 2;
 }
@@ -537,8 +522,8 @@ body {
 
 .fix-row {
   display: flex;
-  align-items: flex-start;
-  gap: 1rem;
+  flex-direction: column;
+  gap: 0.55rem;
   background: #fff;
   border: 1px solid rgba(0, 0, 0, 0.06);
   border-radius: var(--radius);
@@ -546,23 +531,30 @@ body {
   box-shadow: 0 2px 12px rgba(0, 0, 0, 0.03);
 }
 
+.fix-row-head {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+
 .fix-emoji {
-  font-size: 1.6rem;
-  line-height: 1.3;
+  font-size: 1.45rem;
+  line-height: 1;
   flex-shrink: 0;
 }
 
 .fix-row h3 {
   font-size: 1.15rem;
   font-weight: 700;
-  margin-bottom: 0.3rem;
+  margin: 0;
 }
 
 .fix-row p {
   font-size: 0.95rem;
   color: var(--text-muted);
   line-height: 1.6;
-  margin-bottom: 0;
+  margin: 0;
+  text-align: left;
 }
 
 .fix-row a {
@@ -577,7 +569,7 @@ body {
 
 /* CTA */
 .cta-section {
-  background: linear-gradient(160deg, #2ecc71 0%, var(--accent) 42%, var(--accent-dark) 100%);
+  background: linear-gradient(160deg, #1aa394 0%, var(--accent) 42%, var(--accent-dark) 100%);
   color: #fff;
 }
 
@@ -780,7 +772,20 @@ body {
   }
 
   .hero-actions {
-    margin-top: 1.75rem;
+    margin-top: 1.5rem;
+  }
+
+  .hero-proof {
+    display: flex;
+    align-items: center;
+    gap: 0.85rem;
+    margin-top: 1.35rem;
+    padding: 0.7rem 0.85rem;
+    background: #fff;
+    border: 1px solid rgba(0, 0, 0, 0.06);
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(16, 72, 36, 0.08);
+    max-width: 22rem;
   }
 
   .hero-preview-col {
@@ -801,10 +806,6 @@ body {
     margin-left: auto;
     margin-right: 0;
   }
-
-  .hero-preview-photo {
-    height: 168px;
-  }
 }
 
 @media (max-width: 575.98px) {
@@ -820,10 +821,6 @@ body {
   .btn-hero-ghost {
     width: 100%;
     text-align: center;
-  }
-
-  .hero-preview-photo {
-    height: 132px;
   }
 
   .waitlist-row {
