@@ -18,7 +18,7 @@
       "hero.title1": "Snap your meal.",
       "hero.title2": "It's logged.",
       "hero.lead":
-        "The AI food journal with a built-in coach. No databases, no weighing, no math.",
+        "Eat normally. Take a photo. We handle calories, macros, and tracking.",
       "hero.cta1": "Join the waitlist",
       "hero.cta2": "See why ↓",
       "hero.preview.chip": "AI scan",
@@ -74,7 +74,7 @@
       "hero.title1": "Prenez une photo.",
       "hero.title2": "C'est noté.",
       "hero.lead":
-        "Le journal alimentaire IA avec un coach intégré. Pas de base de données, pas de pesée, pas de calculs.",
+        "Mangez normalement. Prenez une photo. On s'occupe des calories, des macros et du suivi.",
       "hero.cta1": "Rejoindre la liste d'attente",
       "hero.cta2": "Voir pourquoi ↓",
       "hero.preview.chip": "Analyse IA",
