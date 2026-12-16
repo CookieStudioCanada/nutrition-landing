@@ -49,22 +49,6 @@
     el.style.transitionDelay = (i % 3) * 0.12 + "s";
   });
 
-  var heroPreviewCard = document.querySelector(".hero-preview-card");
-  if (heroPreviewCard && "IntersectionObserver" in window) {
-    var heroObserver = new IntersectionObserver(
-      function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add("is-animated");
-            heroObserver.unobserve(entry.target);
-          }
-        });
-      },
-      { threshold: 0.35, rootMargin: "0px 0px -10% 0px" }
-    );
-    heroObserver.observe(heroPreviewCard);
-  }
-
   var waitlistForm = document.querySelector(".waitlist-form");
   if (waitlistForm) {
     var feedback = waitlistForm.querySelector(".waitlist-feedback");

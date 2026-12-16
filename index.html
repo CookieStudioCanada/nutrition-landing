@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" data-i18n="meta.description" content="Nutrition — snap a photo of your meal and it's logged. AI nutrition tracking with a built-in coach. Your data stays on your iPhone.">
+  <meta name="description" data-i18n="meta.description" content="Nutrition — track what you eat. Calories, protein, and six other nutrients, without measuring everything. Photo, voice, or text. Your data stays on your iPhone.">
   <meta name="theme-color" content="#eef8f6">
-  <title data-i18n="meta.title">Nutrition — Snap your meal. It's logged.</title>
+  <title data-i18n="meta.title">Nutrition — Track what you eat.</title>
   <link rel="alternate" hreflang="en-CA" href="./" id="hreflang-en">
   <link rel="alternate" hreflang="fr-CA" href="./?lang=fr" id="hreflang-fr">
   <link rel="alternate" hreflang="x-default" href="./" id="hreflang-default">
@@ -28,7 +28,6 @@
           <span class="lang-sep" aria-hidden="true">/</span>
           <button type="button" class="lang-btn" data-lang="fr" aria-pressed="false">FR</button>
         </div>
-        <a class="btn btn-success btn-sm px-3" href="#download" data-i18n="nav.getApp">Get the app</a>
       </div>
     </div>
   </nav>
@@ -40,53 +39,39 @@
       <span class="hero-orb hero-orb-2"></span>
     </div>
     <div class="container hero-shell">
-      <div class="row align-items-center g-4 g-xl-5">
-        <div class="col-lg-6 hero-copy">
+      <div class="hero-copy">
           <h1 class="hero-title">
-            <span class="hero-title-line" data-i18n="hero.title1">Snap your meal.</span>
-            <span class="hero-title-line"><em data-i18n="hero.title2">It's logged.</em></span>
+            <span class="hero-title-line" data-i18n="hero.title1">Track what you eat.</span>
           </h1>
-          <p class="hero-lead" data-i18n="hero.lead">Eat normally. Take a photo. We handle calories, macros, and tracking.</p>
-          <div class="hero-proof" aria-hidden="true">
-            <img class="hero-proof-thumb" src="assets/hero-ramen.jpg" alt="" width="56" height="56">
-            <div class="hero-proof-copy">
-              <strong data-i18n="hero.preview.meal">Spicy ramen bowl</strong>
-              <span data-i18n="hero.preview.logged">680 kcal · logged</span>
+          <p class="hero-sub" data-i18n="hero.sub">Calories, protein, and the other macros without measuring everything.</p>
+          <p class="hero-lead" data-i18n="hero.lead">Take a photo of your meal, or describe it out loud or in writing. Your coach estimates your calories, your protein, and six other nutrients, then shows you where you stand for the day.</p>
+          <div class="hero-proofs" aria-hidden="true">
+            <div class="hero-proof">
+              <img class="hero-proof-thumb" src="assets/hero-steak.jpg" alt="" width="52" height="52">
+              <div class="hero-proof-copy">
+                <strong data-i18n="hero.proof.steak">Steak, potatoes & chimichurri</strong>
+                <span data-i18n="hero.proof.steak.meta">740 kcal · 48g protein</span>
+              </div>
+            </div>
+            <div class="hero-proof">
+              <img class="hero-proof-thumb" src="assets/hero-tonkotsu.jpg" alt="" width="52" height="52">
+              <div class="hero-proof-copy">
+                <strong data-i18n="hero.proof.ramen">Tonkotsu ramen</strong>
+                <span data-i18n="hero.proof.ramen.meta">890 kcal · 34g protein · 38g fat</span>
+              </div>
+            </div>
+            <div class="hero-proof">
+              <img class="hero-proof-thumb" src="assets/hero-banhmi.jpg" alt="" width="52" height="52">
+              <div class="hero-proof-copy">
+                <strong data-i18n="hero.proof.banhmi">Banh mi</strong>
+                <span data-i18n="hero.proof.banhmi.meta">540 kcal · 22g protein · 62g carbs</span>
+              </div>
             </div>
           </div>
           <div class="hero-actions">
             <a class="btn btn-success btn-hero-primary" href="#download" data-i18n="hero.cta1">Join the waitlist</a>
             <a class="btn btn-hero-ghost" href="#why" data-i18n="hero.cta2">See why ↓</a>
           </div>
-        </div>
-        <div class="col-lg-6 hero-preview-col">
-          <div class="hero-mobile-preview" aria-hidden="true">
-            <div class="hero-preview-card">
-              <div class="hero-preview-photo">
-                <img class="hero-preview-img" src="assets/hero-ramen.jpg" alt="" width="420" height="368">
-                <div class="demo-scan-line"></div>
-                <div class="demo-viewfinder">
-                  <span></span><span></span><span></span><span></span>
-                </div>
-                <span class="hero-preview-chip"><i class="bi bi-stars"></i> <span data-i18n="hero.preview.chip">AI scan</span></span>
-              </div>
-              <div class="hero-preview-body">
-                <div class="hero-preview-head">
-                  <span class="hero-preview-check"><i class="bi bi-check-lg"></i></span>
-                  <div>
-                    <strong data-i18n="hero.preview.meal">Spicy ramen bowl</strong>
-                    <span data-i18n="hero.preview.logged">680 kcal · logged</span>
-                  </div>
-                </div>
-                <div class="hero-preview-macros">
-                  <div class="hero-preview-macro"><span data-i18n="hero.preview.protein">Protein</span><div class="macro-bar"><div class="macro-fill fill-green hero-macro-fill" style="--fill-target:68%"></div></div><span>34g</span></div>
-                  <div class="hero-preview-macro"><span data-i18n="hero.preview.carbs">Carbs</span><div class="macro-bar"><div class="macro-fill fill-yellow hero-macro-fill" style="--fill-target:74%"></div></div><span>72g</span></div>
-                  <div class="hero-preview-macro"><span data-i18n="hero.preview.fat">Fat</span><div class="macro-bar"><div class="macro-fill fill-orange hero-macro-fill" style="--fill-target:52%"></div></div><span>24g</span></div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
       </div>
     </div>
   </header>
