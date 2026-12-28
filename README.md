@@ -4,7 +4,11 @@ Marketing site for the **Nutrition** iOS app by Cookie Technologies Canada.
 
 ## Live site
 
-**Firebase Hosting** (primary): deploys on push to `main` when repo secrets are set (see [Deployment](#deployment)).
+**Firebase Hosting** (primary): **https://calories-c2314.web.app**
+
+French: **https://calories-c2314.web.app/?lang=fr**
+
+Pushes to `main` can auto-deploy when repo secrets are set (see [Deployment](#deployment)).
 
 **GitHub Pages** (mirror):
 
