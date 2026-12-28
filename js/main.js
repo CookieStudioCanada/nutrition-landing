@@ -6,20 +6,58 @@
   }
 
   var nav = document.getElementById("mainNav");
-  if (!nav) {
-    return;
-  }
+  var themeMeta = document.getElementById("theme-color");
+  var ctaSection = document.querySelector(".cta-section");
+  var THEME_HERO = "#eef8f6";
+  var THEME_CTA = "#0d6e63";
 
-  function onScroll() {
-    if (window.scrollY > 20) {
-      nav.classList.add("scrolled");
+  function setChromeTheme(isCta) {
+    var root = document.documentElement;
+    if (isCta) {
+      root.classList.add("is-cta-zone");
+      if (themeMeta) {
+        themeMeta.setAttribute("content", THEME_CTA);
+      }
+      if (nav) {
+        nav.classList.add("nav-on-cta");
+      }
     } else {
-      nav.classList.remove("scrolled");
+      root.classList.remove("is-cta-zone");
+      if (themeMeta) {
+        themeMeta.setAttribute("content", THEME_HERO);
+      }
+      if (nav) {
+        nav.classList.remove("nav-on-cta");
+      }
     }
   }
 
-  window.addEventListener("scroll", onScroll, { passive: true });
-  onScroll();
+  if (ctaSection && "IntersectionObserver" in window) {
+    var ctaObserver = new IntersectionObserver(
+      function (entries) {
+        entries.forEach(function (entry) {
+          setChromeTheme(entry.isIntersecting && entry.intersectionRatio > 0.35);
+        });
+      },
+      { threshold: [0, 0.35, 0.55] }
+    );
+    ctaObserver.observe(ctaSection);
+  } else {
+    setChromeTheme(false);
+  }
+
+  if (nav) {
+    function onScroll() {
+      if (window.scrollY > 20) {
+        nav.classList.add("scrolled");
+      } else {
+        nav.classList.remove("scrolled");
+      }
+    }
+
+    window.addEventListener("scroll", onScroll, { passive: true });
+    onScroll();
+  }
 
   var fadeTargets = document.querySelectorAll(
     ".pain-line, .fix-row, .cta-card"
