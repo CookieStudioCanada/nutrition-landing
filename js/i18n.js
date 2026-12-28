@@ -32,7 +32,9 @@
       "pain.title": "Tracking food feels like homework.",
       "pain.item1": "Searching a database for “1 cup rice, cooked”",
       "pain.item2": "Weighing chicken breast at 8 a.m.",
-      "pain.item3": "Giving up 3 days later",
+      "pain.item3": "Guessing portions when you eat out",
+      "pain.item4": "Re-logging the same breakfast every day",
+      "pain.item5": "Giving up after a few days",
       "fix.kicker": "The fix",
       "fix.title": "So we removed the homework.",
       "fix.item1.title": "Snap it",
@@ -41,14 +43,14 @@
       "fix.item2.title": "Ask your coach",
       "fix.item2.desc":
         "It knows your goals, meals, and habits; it even reads restaurant menus. Ask anything, from “what should I order?” to “how was my week?”",
-      "fix.item4.title": "Log favorites in one tap",
-      "fix.item4.desc":
-        "Your morning coffee, your go-to lunch: saved once, logged instantly. Your recent meals are always one tap away too.",
-      "fix.item5.title": "Get goals that fit you",
-      "fix.item5.desc":
-        "Daily targets set from your body, activity, and goal. No guessing; when your profile changes, your targets follow.",
-      "fix.item3.title": "Track your history",
+      "fix.item3.title": "Log favorites in one tap",
       "fix.item3.desc":
+        "Your morning coffee, your go-to lunch: saved once, logged instantly. Your recent meals are always one tap away too.",
+      "fix.item4.title": "Get goals that fit you",
+      "fix.item4.desc":
+        "Daily targets set from your body, activity, and goal. No guessing; when your profile changes, your targets follow.",
+      "fix.item5.title": "Track your history",
+      "fix.item5.desc":
         "Color-coded progress through the day: green means you're on track. Open the calendar to revisit any day you've logged.",
       "cta.title": "Be first to try it.",
       "cta.lead": "Coming soon to the App Store",
@@ -89,7 +91,9 @@
       "pain.title": "Suivre son alimentation, c'est comme des devoirs.",
       "pain.item1": "Chercher « 1 tasse de riz cuit » dans une base de données",
       "pain.item2": "Peser son poulet à 8 h le matin",
-      "pain.item3": "Abandonner 3 jours plus tard",
+      "pain.item3": "Deviner les portions au restaurant",
+      "pain.item4": "Re-noter le même déjeuner chaque matin",
+      "pain.item5": "Abandonner après quelques jours",
       "fix.kicker": "La solution",
       "fix.title": "On a enlevé les devoirs.",
       "fix.item1.title": "Une photo, c'est tout",
@@ -98,14 +102,14 @@
       "fix.item2.title": "Demandez à votre coach",
       "fix.item2.desc":
         "Il connaît vos objectifs, vos repas et vos habitudes; il lit même les menus de resto. Demandez-lui n'importe quoi : « je commande quoi? » ou « comment a été ma semaine? »",
-      "fix.item4.title": "Vos favoris en un tap",
-      "fix.item4.desc":
-        "Votre café du matin, votre lunch habituel : enregistrés une fois, notés instantanément. Vos repas récents sont toujours à portée de main.",
-      "fix.item5.title": "Des cibles faites pour vous",
-      "fix.item5.desc":
-        "Des objectifs quotidiens calculés selon votre corps, votre activité et votre but. Pas de devinettes; si votre profil change, vos cibles suivent.",
-      "fix.item3.title": "Suivez votre historique",
+      "fix.item3.title": "Vos favoris en un tap",
       "fix.item3.desc":
+        "Votre café du matin, votre lunch habituel : enregistrés une fois, notés instantanément. Vos repas récents sont toujours à portée de main.",
+      "fix.item4.title": "Des cibles faites pour vous",
+      "fix.item4.desc":
+        "Des objectifs quotidiens calculés selon votre corps, votre activité et votre but. Pas de devinettes; si votre profil change, vos cibles suivent.",
+      "fix.item5.title": "Suivez votre historique",
+      "fix.item5.desc":
         "Vos progrès en couleurs tout au long de la journée : vert, vous êtes sur la bonne voie. Ouvrez le calendrier pour revoir n'importe quelle journée.",
       "cta.title": "Soyez parmi les premiers.",
       "cta.lead": "Bientôt sur l'App Store",
