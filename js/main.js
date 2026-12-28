@@ -6,6 +6,44 @@
   }
 
   var nav = document.getElementById("mainNav");
+  var themeMeta = document.getElementById("theme-color");
+  var ctaSection = document.querySelector(".cta-section");
+  var THEME_LIGHT = "#ffffff";
+  var THEME_CTA = "#0d6e63";
+
+  function setChromeTheme(isCta) {
+    var root = document.documentElement;
+    if (isCta) {
+      root.classList.add("is-cta-zone");
+      if (themeMeta) {
+        themeMeta.setAttribute("content", THEME_CTA);
+      }
+      if (nav) {
+        nav.classList.add("nav-on-cta");
+      }
+    } else {
+      root.classList.remove("is-cta-zone");
+      if (themeMeta) {
+        themeMeta.setAttribute("content", THEME_LIGHT);
+      }
+      if (nav) {
+        nav.classList.remove("nav-on-cta");
+      }
+    }
+  }
+
+  if (ctaSection && "IntersectionObserver" in window) {
+    var ctaObserver = new IntersectionObserver(
+      function (entries) {
+        entries.forEach(function (entry) {
+          setChromeTheme(entry.isIntersecting && entry.intersectionRatio > 0.35);
+        });
+      },
+      { threshold: [0, 0.35, 0.55] }
+    );
+    ctaObserver.observe(ctaSection);
+  }
+
   if (!nav) {
     return;
   }

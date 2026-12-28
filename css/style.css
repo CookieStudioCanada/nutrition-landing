@@ -27,17 +27,8 @@ html {
   scroll-behavior: smooth;
 }
 
-/* Top overscroll stays mint; bottom overscroll and any gap under the CTA stay teal. */
-html:has(.cta-section) {
-  background-color: var(--accent-dark);
-  background-image: linear-gradient(
-    to bottom,
-    #eef8f6 0,
-    #eef8f6 50%,
-    var(--accent-dark) 50%,
-    var(--accent-dark) 100%
-  );
-  background-attachment: fixed;
+html.is-cta-zone {
+  background: var(--accent-dark);
 }
 
 body {
@@ -48,23 +39,45 @@ body {
   max-width: 100%;
 }
 
-body:has(.cta-section) {
-  background: transparent;
-}
-
 /* Navbar */
 #mainNav {
   background: rgba(255, 255, 255, 0.85);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   transition: box-shadow 0.3s ease, background 0.3s ease;
-  padding-top: 0.75rem;
+  padding-top: max(0.75rem, env(safe-area-inset-top));
   padding-bottom: 0.75rem;
 }
 
 #mainNav.scrolled {
   box-shadow: 0 2px 20px rgba(0, 0, 0, 0.06);
   background: rgba(255, 255, 255, 0.95);
+}
+
+#mainNav.nav-on-cta {
+  background: rgba(13, 110, 99, 0.92);
+  box-shadow: none;
+}
+
+#mainNav.nav-on-cta .navbar-brand,
+#mainNav.nav-on-cta .lang-btn {
+  color: rgba(255, 255, 255, 0.92) !important;
+}
+
+#mainNav.nav-on-cta .lang-btn {
+  color: rgba(255, 255, 255, 0.55) !important;
+}
+
+#mainNav.nav-on-cta .lang-btn.active {
+  color: #fff !important;
+}
+
+#mainNav.nav-on-cta .lang-sep {
+  color: rgba(255, 255, 255, 0.35);
+}
+
+#mainNav.nav-on-cta.scrolled {
+  box-shadow: 0 2px 16px rgba(0, 0, 0, 0.12);
 }
 
 #mainNav .container {
@@ -446,9 +459,11 @@ body:has(.cta-section) {
 /* CTA */
 .cta-section {
   position: relative;
-  background: linear-gradient(160deg, #1aa394 0%, var(--accent) 42%, var(--accent-dark) 100%);
+  background-color: var(--accent-dark);
+  background-image: linear-gradient(160deg, #1aa394 0%, var(--accent) 42%, var(--accent-dark) 100%);
   color: #fff;
   min-height: 100svh;
+  min-height: 100dvh;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -459,8 +474,9 @@ body:has(.cta-section) {
   flex-direction: column;
   align-items: center;
   width: 100%;
+  flex: 1;
   padding-top: 5.75rem;
-  padding-bottom: max(3rem, calc(1.5rem + env(safe-area-inset-bottom)));
+  padding-bottom: max(1.5rem, env(safe-area-inset-bottom));
 }
 
 .cta-body {
