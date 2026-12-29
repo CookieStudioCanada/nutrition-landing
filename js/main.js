@@ -18,7 +18,7 @@
       if (themeMeta) {
         themeMeta.setAttribute("content", THEME_CTA);
       }
-      if (nav) {
+      if (nav && nav.classList.contains("fixed-top")) {
         nav.classList.add("nav-on-cta");
       }
     } else {
@@ -46,7 +46,7 @@
     setChromeTheme(false);
   }
 
-  if (nav) {
+  if (nav && nav.classList.contains("fixed-top")) {
     function onScroll() {
       if (window.scrollY > 20) {
         nav.classList.add("scrolled");
