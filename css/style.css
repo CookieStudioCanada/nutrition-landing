@@ -27,7 +27,8 @@ html {
   scroll-behavior: smooth;
 }
 
-html.is-cta-zone {
+html.is-cta-zone,
+html.is-cta-zone body {
   background: var(--accent-dark);
 }
 
@@ -39,44 +40,57 @@ body {
   max-width: 100%;
 }
 
-/* Navbar */
+/* Navbar — fixed-top on legal pages; hero-nav scrolls with the page on home */
 #mainNav {
-  background: rgba(238, 248, 246, 0.9);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
   transition: box-shadow 0.3s ease, background 0.3s ease, color 0.3s ease;
   padding-top: max(0.75rem, env(safe-area-inset-top));
   padding-bottom: 0.75rem;
 }
 
-#mainNav.scrolled:not(.nav-on-cta) {
+#mainNav.fixed-top {
+  background: rgba(238, 248, 246, 0.9);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+#mainNav.hero-nav {
+  position: relative;
+  z-index: 2;
+  flex-shrink: 0;
+  width: 100%;
+  background: transparent;
+  padding-left: 0;
+  padding-right: 0;
+}
+
+#mainNav.fixed-top.scrolled:not(.nav-on-cta) {
   box-shadow: 0 2px 20px rgba(0, 0, 0, 0.06);
   background: rgba(255, 255, 255, 0.95);
 }
 
-#mainNav.nav-on-cta {
+#mainNav.fixed-top.nav-on-cta {
   background: rgba(13, 110, 99, 0.92);
   box-shadow: none;
 }
 
-#mainNav.nav-on-cta .navbar-brand,
-#mainNav.nav-on-cta .lang-btn {
+#mainNav.fixed-top.nav-on-cta .navbar-brand,
+#mainNav.fixed-top.nav-on-cta .lang-btn {
   color: rgba(255, 255, 255, 0.92) !important;
 }
 
-#mainNav.nav-on-cta .lang-btn {
+#mainNav.fixed-top.nav-on-cta .lang-btn {
   color: rgba(255, 255, 255, 0.55) !important;
 }
 
-#mainNav.nav-on-cta .lang-btn.active {
+#mainNav.fixed-top.nav-on-cta .lang-btn.active {
   color: #fff !important;
 }
 
-#mainNav.nav-on-cta .lang-sep {
+#mainNav.fixed-top.nav-on-cta .lang-sep {
   color: rgba(255, 255, 255, 0.35);
 }
 
-#mainNav.nav-on-cta.scrolled {
+#mainNav.fixed-top.nav-on-cta.scrolled {
   box-shadow: 0 2px 16px rgba(0, 0, 0, 0.12);
 }
 
@@ -178,7 +192,6 @@ body {
   display: flex;
   flex-direction: column;
   justify-content: center;
-  padding-top: env(safe-area-inset-top, 0px);
 }
 
 .hero-bg {
@@ -219,7 +232,11 @@ body {
   z-index: 1;
   width: 100%;
   max-width: 1280px;
-  padding: 5.75rem var(--page-gutter) 3rem;
+  padding: 0.5rem var(--page-gutter) max(3rem, env(safe-area-inset-bottom));
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
 }
 
 .hero-title {
@@ -349,7 +366,7 @@ body {
 .pain-shell {
   width: 100%;
   max-width: 680px;
-  padding-top: 5.75rem;
+  padding-top: clamp(3rem, 10vh, 5rem);
   padding-bottom: 3rem;
 }
 
@@ -469,6 +486,7 @@ body {
   display: flex;
   flex-direction: column;
   justify-content: center;
+  padding-bottom: env(safe-area-inset-bottom, 0px);
 }
 
 .cta-shell {
@@ -477,7 +495,7 @@ body {
   align-items: center;
   width: 100%;
   flex: 1;
-  padding-top: 5.75rem;
+  padding-top: clamp(3rem, 10vh, 5rem);
   padding-bottom: max(1.5rem, env(safe-area-inset-bottom));
 }
 
