@@ -37,21 +37,23 @@
       "pain.item5": "Giving up after a few days",
       "fix.kicker": "The fix",
       "fix.title": "So we removed the homework.",
+      "fix.intro":
+        "Five ways Nutrition replaces the chores: faster logging, answers when you need them, and progress you can actually see.",
       "fix.item1.title": "Snap it",
       "fix.item1.desc":
-        "One photo: calories, protein, and more, logged in seconds. Typing or talking works too.",
+        "Photograph your meal — calories, protein, and six more nutrients land in your log within seconds. Typing or voice works the same way.",
       "fix.item2.title": "Ask your coach",
       "fix.item2.desc":
-        "It knows your goals, meals, and habits; it even reads restaurant menus. Ask anything, from “what should I order?” to “how was my week?”",
+        "Your coach knows your goals, meals, and habits, and can read restaurant menus. Ask what to order, how your week went, or anything else.",
       "fix.item3.title": "Log favorites in one tap",
       "fix.item3.desc":
-        "Your morning coffee, your go-to lunch: saved once, logged instantly. Your recent meals are always one tap away too.",
+        "Save your usual coffee, lunch, or snack once, then log it again with one tap. Recent meals stay on deck for the same shortcut.",
       "fix.item4.title": "Get goals that fit you",
       "fix.item4.desc":
-        "Daily targets set from your body, activity, and goal. No guessing; when your profile changes, your targets follow.",
+        "Daily targets come from your body, activity, and goal — not a generic chart. Update your profile and your numbers adjust with you.",
       "fix.item5.title": "Track your history",
       "fix.item5.desc":
-        "Color-coded progress through the day: green means you're on track. Open the calendar to revisit any day you've logged.",
+        "Color-coded progress through the day: green means you're on track. Open the calendar anytime to revisit a day you've logged.",
       "cta.title": "Be first to try it.",
       "cta.lead": "Coming soon to the App Store",
       "cta.badgeAlt": "Download on the App Store — coming soon",
@@ -96,21 +98,23 @@
       "pain.item5": "Abandonner après quelques jours",
       "fix.kicker": "La solution",
       "fix.title": "On a enlevé les devoirs.",
+      "fix.intro":
+        "Cinq façons de remplacer les corvées : noter plus vite, obtenir des réponses quand il faut, et voir vos progrès clairement.",
       "fix.item1.title": "Une photo, c'est tout",
       "fix.item1.desc":
-        "Calories, protéines et plus encore, notées en quelques secondes. Écrire ou dicter, ça marche aussi.",
+        "Une photo suffit : calories, protéines et six indicateurs notés en secondes. Écrire ou dicter, c'est tout aussi rapide.",
       "fix.item2.title": "Demandez à votre coach",
       "fix.item2.desc":
-        "Il connaît vos objectifs, vos repas et vos habitudes; il lit même les menus de resto. Demandez-lui n'importe quoi : « je commande quoi? » ou « comment a été ma semaine? »",
+        "Il connaît vos objectifs, repas et habitudes, et lit les menus de resto. Demandez quoi commander, comment s'est passée votre semaine, ou autre.",
       "fix.item3.title": "Vos favoris en un tap",
       "fix.item3.desc":
-        "Votre café du matin, votre lunch habituel : enregistrés une fois, notés instantanément. Vos repas récents sont toujours à portée de main.",
+        "Enregistrez café, lunch ou collation une fois, puis notez-les en un tap. Vos repas récents restent prêts pour le même raccourci.",
       "fix.item4.title": "Des cibles faites pour vous",
       "fix.item4.desc":
-        "Des objectifs quotidiens calculés selon votre corps, votre activité et votre but. Pas de devinettes; si votre profil change, vos cibles suivent.",
+        "Des objectifs quotidiens selon votre corps, activité et but — pas un graphique générique. Changez votre profil, vos chiffres suivent.",
       "fix.item5.title": "Suivez votre historique",
       "fix.item5.desc":
-        "Vos progrès en couleurs tout au long de la journée : vert, vous êtes sur la bonne voie. Ouvrez le calendrier pour revoir n'importe quelle journée.",
+        "Progrès en couleurs dans la journée : vert, vous êtes sur la bonne voie. Ouvrez le calendrier pour revoir n'importe quelle journée notée.",
       "cta.title": "Soyez parmi les premiers.",
       "cta.lead": "Bientôt sur l'App Store",
       "cta.badgeAlt": "Télécharger dans l'App Store — bientôt disponible",

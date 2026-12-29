@@ -181,7 +181,7 @@ body {
   margin-bottom: 0.85rem;
 }
 
-/* Hero, pain, and CTA each own at least one screen. */
+/* Hero and pain each own at least one screen; CTA ends at the footer. */
 .hero {
   position: relative;
   overflow: hidden;
@@ -419,12 +419,20 @@ body {
   font-size: clamp(1.85rem, 4.5vw, 2.75rem);
   font-weight: 800;
   letter-spacing: -0.02em;
-  margin-bottom: 2.25rem;
+  margin-bottom: 1rem;
+}
+
+.fix-intro {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  line-height: 1.6;
+  max-width: 36rem;
+  margin: 0 0 2.25rem;
 }
 
 .fix-rows {
-  display: flex;
-  flex-direction: column;
+  display: grid;
+  grid-template-columns: 1fr;
   gap: clamp(1.5rem, 4vh, 2.25rem);
 }
 
@@ -432,6 +440,7 @@ body {
   display: flex;
   flex-direction: column;
   gap: 0.55rem;
+  height: 100%;
   background: #fff;
   border: 1px solid rgba(0, 0, 0, 0.06);
   border-radius: var(--radius);
@@ -463,6 +472,7 @@ body {
   line-height: 1.6;
   margin: 0;
   text-align: left;
+  flex: 1;
 }
 
 .fix-row a {
@@ -478,15 +488,12 @@ body {
 /* CTA */
 .cta-section {
   position: relative;
-  background-color: var(--accent-dark);
-  background-image: linear-gradient(160deg, #1aa394 0%, var(--accent) 42%, var(--accent-dark) 100%);
+  background: var(--accent-dark);
   color: #fff;
-  min-height: 100svh;
-  min-height: 100dvh;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  padding-bottom: env(safe-area-inset-bottom, 0px);
+  min-height: auto;
+  display: block;
+  padding-top: clamp(3rem, 10vh, 5rem);
+  padding-bottom: max(0px, env(safe-area-inset-bottom));
 }
 
 .cta-shell {
@@ -494,9 +501,8 @@ body {
   flex-direction: column;
   align-items: center;
   width: 100%;
-  flex: 1;
-  padding-top: clamp(3rem, 10vh, 5rem);
-  padding-bottom: max(1.5rem, env(safe-area-inset-bottom));
+  padding-top: 0;
+  padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
 }
 
 .cta-body {
@@ -706,5 +712,9 @@ body {
 
   .waitlist-btn {
     width: 100%;
+  }
+
+  .fix-row p {
+    min-height: calc(0.95rem * 1.6 * 3);
   }
 }
